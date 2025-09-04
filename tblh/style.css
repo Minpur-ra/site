@@ -1,0 +1,99 @@
+
+
+.ini{
+    background-color: aliceblue;
+    width: 500px;
+    margin-left: 700px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.cabecalho img{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    border: 1px black solid;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+}
+
+.cabecalho{
+    text-align: center;
+    align-items: center;
+}
+
+.links{
+}
+
+.links a{
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-decoration: none;
+}
+.wts{
+     height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #00695B ;
+}
+.links img{
+    height: 50px;
+    margin-left: 10px;
+    width: auto;
+}
+.tele{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #1564C0;
+}.twt{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #1DA1F3 ;
+}.inst{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #F67C01 ;
+}.ytb{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #F80000 ;
+}.link{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 50px;
+    border: 100px;
+    margin: 30 px;
+    background-color: #0E47A1 ;
+}
